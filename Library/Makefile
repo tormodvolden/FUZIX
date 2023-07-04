@@ -124,7 +124,6 @@ ifeq ($(USERCPU),z80)
 	install -m 0644 include/netinet/*.h /opt/fcc/include/netinet
 	install -m 0644 include/readline/*.h /opt/fcc/include/readline
 	install -m 0644 include/sys/*.h /opt/fcc/include/sys
-	install -m 0644 ../Kernel/include/drivewire.h /opt/fcc/include/sys/
 	install -m 0644 ../Kernel/include/userstructs.h /opt/fcc/include/sys/
 endif
 ifeq ($(USERCPU),ez80_z80)
@@ -143,24 +142,20 @@ ifeq ($(USERCPU),ez80_z80)
 	install -m 0644 include/netinet/*.h /opt/fcc/include/netinet
 	install -m 0644 include/readline/*.h /opt/fcc/include/readline
 	install -m 0644 include/sys/*.h /opt/fcc/include/sys
-	install -m 0644 ../Kernel/include/drivewire.h /opt/fcc/include/sys/
 	install -m 0644 ../Kernel/include/userstructs.h /opt/fcc/include/sys/
 endif
 ifeq ($(USERCPU),6502)
 	install -m 0644 ../Kernel/include/userstructs.h include/sys/
-	install -m 0644 ../Kernel/include/drivewire.h include/sys/
 endif
 ifeq ($(USERCPU),tms9995)
 	install -m 0644 ../Kernel/include/userstructs.h include/sys/
 endif
 ifeq ($(USERCPU),6303)
 	install -m 0644 ../Kernel/include/userstructs.h include/sys/
-	install -m 0644 ../Kernel/include/drivewire.h include/sys/
 endif
 ifeq ($(USERCPU),ns32k)
 	install -m 0644 ../Kernel/include/userstructs.h include/sys/
 endif
 ifeq ($(USERCPU),wrx6)
 	install -m 0644 ../Kernel/include/userstructs.h include/sys/
-	install -m 0644 ../Kernel/include/drivewire.h include/sys/
 endif
